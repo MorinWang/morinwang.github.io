@@ -24,7 +24,7 @@ Dr. Maolin Wang​ is a Research Assistant Professor at the Hong Kong Institute 
 
 # 🔥 News
 - *2026.12*: 🎉🎉 Some papers have been accepted by **ICLR 2027**.
-- - *2026.12*: 🎉 Our paper *ScalingNote: Scaling up Retrievers with Large Language Models for Real-World Dense Retrieval* has been accepted by **IEEE Transactions on Services Computing (TSC)**. 
+- *2026.12*: 🎉 Our paper *ScalingNote: Scaling up Retrievers with Large Language Models for Real-World Dense Retrieval* has been accepted by **IEEE Transactions on Services Computing (TSC)**. 
 - *2026.11*:  🎉🎉 Our paper *Tensor Networks Meet Neural Networks: A Survey and Future Perspectives* has been accepted by Proceedings of the IEEE. This paper means a lot to me: I began working on it the first time I ever took part in writing a paper. Seven years later, I still remember what it felt like to start doing research. My deepest gratitude to Prof. Zenglin Xu for guiding me into research!
 - *2026.11*:  🎉🎉 Our paper *TaCo: Auditable Task-Code Distributions for Few-Shot Graph Task Retrieval* has been accepted as a main conference paper by the 20th ACM International Conference on Web Search and Data Mining (WSDM 2027, acceptance rate: 277/1756 = 15.8%).
 - *2026.11*:  🎉🎉 I delivered a tutorial on *Reinforced Generative Information Retrieval* (focusing on generative document retrieval and recommendation) at NLPCC 2026.
