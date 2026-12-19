@@ -110,19 +110,19 @@ Dr. Maolin Wang​ is a Research Assistant Professor at the Hong Kong Institute 
 
 ### 2026
 
-[C66] Ziqian Liu, Yongxue Xu, Enze Zhang, Jiaqi Zhang, Hao Wang, and **Maolin Wang**†. (2027). Graph Domain Adaptation Does Not End with Representation Learning. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (†Corresponding Author).
+[C66] Ziqian Liu, Yongxue Xu, Enze Zhang, Jiaqi Zhang, Hao Wang, and **Maolin Wang**†. (2027). Graph Domain Adaptation Does Not End with Representation Learning. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (**CCF-A**) (†Corresponding Author).
 
 
-[C65] Haocheng Yang, Yuchao Zhang, Licheng Pan, Jiajun Fan, **Maolin Wang**, Kangning Zhang, Shuai Shao, Shijian Wang, Yuan Lu, Chunyuan Zheng, and Hao Wang. (2027). RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+[C65] Haocheng Yang, Yuchao Zhang, Licheng Pan, Jiajun Fan, **Maolin Wang**, Kangning Zhang, Shuai Shao, Shijian Wang, Yuan Lu, Chunyuan Zheng, and Hao Wang. (2027). RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (**CCF-A**)
 
-[C64] Jihoon Jung, Tianyi Xu, Qinglong Liu, Yaorui Chen, Zhouyang Liu, **Maolin Wang**, Yang Wang, and Ye Wei. (2027). Beyond Error Rates: Separating Difficulty from Decision-Rule Shift in Neural Quantum Error Correction. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+[C64] Jihoon Jung, Tianyi Xu, Qinglong Liu, Yaorui Chen, Zhouyang Liu, **Maolin Wang**, Yang Wang, and Ye Wei. (2027). Beyond Error Rates: Separating Difficulty from Decision-Rule Shift in Neural Quantum Error Correction. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (**CCF-A**)
 
-[C63] Yi Wen, Guorui Li, Derong Xu, Hao Chen, **Maolin Wang**, Pengyue Jia, Dugang Liu, Shaohui Wu, Weihong Luo, Xiku Du, Xiaopeng Li, Zichuan Fu, Yu Yang, Lijia Wang, Wanyu Wang, and Xiangyu Zhao. (2027). Beyond Memorization: Benchmarking Memory Utilization in Conversational LLM Agents. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+[C63] Yi Wen, Guorui Li, Derong Xu, Hao Chen, **Maolin Wang**, Pengyue Jia, Dugang Liu, Shaohui Wu, Weihong Luo, Xiku Du, Xiaopeng Li, Zichuan Fu, Yu Yang, Lijia Wang, Wanyu Wang, and Xiangyu Zhao. (2027). Beyond Memorization: Benchmarking Memory Utilization in Conversational LLM Agents. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (**CCF-A**)
 
 
-[C62] **Maolin Wang**, Yuli Wang, Baiyuan Qiu, and Haoran Yang. (2027). Certification, Not Search: Deployment-Time Model Sharing under Hard Per-Cell Risk Contracts. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+[C62] **Maolin Wang**, Yuli Wang, Baiyuan Qiu, and Haoran Yang. (2027). Certification, Not Search: Deployment-Time Model Sharing under Hard Per-Cell Risk Contracts. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (**CCF-A**)
 
-[C61] Jiaqi He and **Maolin Wang**†. (2027). TaCo: Auditable Task-Code Distributions for Few-Shot Graph Task Retrieval. In *Proceedings of the ACM International Conference on Web Search and Data Mining (WSDM)* (**CCF-B**). (†Corresponding Author).
+[C61] Jiaqi He and **Maolin Wang**†. (2027). TaCo: Auditable Task-Code Distributions for Few-Shot Graph Task Retrieval. In *Proceedings of the ACM International Conference on Web Search and Data Mining (WSDM)* (**CCF-B**). (†Corresponding Author). (**CCF-A**)
 
 [C60] **Maolin Wang**, Yu Wang, Zichun Liu, Baiyuan Qiu, Jiguang Shen, Chenbin Zhang, Haoran Yang, and Hao Miao. (2026). TRACE: State-Aware Query Processing over Temporal Evidence Graphs for Conversational Data. In *Proceedings of the 42nd IEEE International Conference on Data Engineering (ICDE 2027)* (**CCF-A**).
 
