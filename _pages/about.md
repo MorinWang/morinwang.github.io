@@ -23,6 +23,8 @@ Dr. Maolin Wang​ is a Research Assistant Professor at the Hong Kong Institute 
 
 
 # 🔥 News
+- *2026.12*: 🎉🎉 Some papers have been accepted by **ICLR 2027**.
+- - *2026.12*: 🎉 Our paper *ScalingNote: Scaling up Retrievers with Large Language Models for Real-World Dense Retrieval* has been accepted by **IEEE Transactions on Services Computing (TSC)**. 
 - *2026.11*:  🎉🎉 Our paper *Tensor Networks Meet Neural Networks: A Survey and Future Perspectives* has been accepted by Proceedings of the IEEE. This paper means a lot to me: I began working on it the first time I ever took part in writing a paper. Seven years later, I still remember what it felt like to start doing research. My deepest gratitude to Prof. Zenglin Xu for guiding me into research!
 - *2026.11*:  🎉🎉 Our paper *TaCo: Auditable Task-Code Distributions for Few-Shot Graph Task Retrieval* has been accepted as a main conference paper by the 20th ACM International Conference on Web Search and Data Mining (WSDM 2027, acceptance rate: 277/1756 = 15.8%).
 - *2026.11*:  🎉🎉 I delivered a tutorial on *Reinforced Generative Information Retrieval* (focusing on generative document retrieval and recommendation) at NLPCC 2026.
@@ -80,7 +82,9 @@ Dr. Maolin Wang​ is a Research Assistant Professor at the Hong Kong Institute 
  
 **Journal Papers**
 
-[J11] **Maolin Wang**, Yu Pan, Zenglin Xu, Guangxi Li, Xiangli Yang, Danilo Mandic, and Andrzej Cichocki. (2026). *Tensor Networks Meet Neural Networks: A Survey and Future Perspectives*. In *Proceedings of the IEEE(**Impact Factor: 30.9**) (**CCF-A**) (**JCR-Q1**)*.
+[J12] **Maolin Wang**, Yu Pan, Zenglin Xu, Guangxi Li, Xiangli Yang, Danilo Mandic, and Andrzej Cichocki. (2026). *Tensor Networks Meet Neural Networks: A Survey and Future Perspectives*. In *Proceedings of the IEEE(**Impact Factor: 30.9**) (**CCF-A**) (**JCR-Q1**)*.
+
+[J11] Suyuan Huang, Chao Zhang, Yuanyuan Wu, Haoxin Zhang, Yuan Wang, **Maolin Wang**, Shaosheng Cao, Tong Xu, Xiangyu Zhao, Zengchang Qin, Yan Gao, Yunhan Bai, Jun Fan, Yao Hu, and Enhong Chen. (2026). ScalingNote: Scaling up Retrievers with Large Language Models for Real-World Dense Retrieval. *IEEE Transactions on Services Computing (TSC)* (**CCF-A**). (**Deployed in Xiaohongshu (RedNote)'s real-world production system**).
 
 [J10] Huidong Wu, Dengsheng Wu, **Maolin Wang**, Haoran Yang, Xiangyu Zhao, and Jianping Li. (2026). *Structure-Coupled Generative Graph Condensation*. In *IEEE Transactions on Knowledge and Data Engineering (TKDE) (**Impact Factor: 10.4**) (**CCF-A**) (**JCR-Q1**)*.
 
@@ -105,6 +109,15 @@ Dr. Maolin Wang​ is a Research Assistant Professor at the Hong Kong Institute 
 **Conference Papers**
 
 ### 2026
+
+[C65] Haocheng Yang, Yuchao Zhang, Licheng Pan, Jiajun Fan, **Maolin Wang**, Kangning Zhang, Shuai Shao, Shijian Wang, Yuan Lu, Chunyuan Zheng, and Hao Wang. (2027). RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+
+[C64] Jihoon Jung, Tianyi Xu, Qinglong Liu, Yaorui Chen, Zhouyang Liu, **Maolin Wang**, Yang Wang, and Ye Wei. (2027). Beyond Error Rates: Separating Difficulty from Decision-Rule Shift in Neural Quantum Error Correction. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+
+[C63] Ziqian Liu, Yongxue Xu, Enze Zhang, Jiaqi Zhang, Hao Wang, and **Maolin Wang**†. (2027). Graph Domain Adaptation Does Not End with Representation Learning. In *Proceedings of the International Conference on Learning Representations (ICLR)*. (†Corresponding Author).
+
+[C62] **Maolin Wang**, Yuli Wang, Baiyuan Qiu, and Haoran Yang. (2027). Certification, Not Search: Deployment-Time Model Sharing under Hard Per-Cell Risk Contracts. In *Proceedings of the International Conference on Learning Representations (ICLR)*.
+
 [C61] Jiaqi He and **Maolin Wang**†. (2027). TaCo: Auditable Task-Code Distributions for Few-Shot Graph Task Retrieval. In *Proceedings of the ACM International Conference on Web Search and Data Mining (WSDM)* (**CCF-B**). (†Corresponding Author).
 
 [C60] **Maolin Wang**, Yu Wang, Zichun Liu, Baiyuan Qiu, Jiguang Shen, Chenbin Zhang, Haoran Yang, and Hao Miao. (2026). TRACE: State-Aware Query Processing over Temporal Evidence Graphs for Conversational Data. In *Proceedings of the 42nd IEEE International Conference on Data Engineering (ICDE 2027)* (**CCF-A**).
